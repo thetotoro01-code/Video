@@ -12,6 +12,9 @@
     ]
   },
   "enabledPlugins": {
-    "social-media-skills@synced": false
+    "social-media-skills@synced": false,
+    "productivity@synced": false,
+    "design@synced": false,
+    "capcut-editing-automation@synced": false
   }
 }
